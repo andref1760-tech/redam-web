@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/redam-web/static/css/main.f198a2dc.css",
+    "main.js": "/redam-web/static/js/main.ef101f26.js",
+    "static/js/453.f414c2f7.chunk.js": "/redam-web/static/js/453.f414c2f7.chunk.js",
+    "index.html": "/redam-web/index.html",
+    "main.f198a2dc.css.map": "/redam-web/static/css/main.f198a2dc.css.map",
+    "main.ef101f26.js.map": "/redam-web/static/js/main.ef101f26.js.map",
+    "453.f414c2f7.chunk.js.map": "/redam-web/static/js/453.f414c2f7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f198a2dc.css",
+    "static/js/main.ef101f26.js"
+  ]
+}
